@@ -1,0 +1,1 @@
+{% set col = ['nights_booked', 'booking_id', 'booking_']%}
